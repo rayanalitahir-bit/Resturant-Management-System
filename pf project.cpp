@@ -193,7 +193,7 @@ int main()
     while(true)
     {
     	cout<<"\n=======================================\n";
-    	cout<"             WAITER TABLET SYSTEM         \n";
+    	cout<<"            WAITER TABLET SYSTEM         \n";
     	cout<<"=======================================\n";
     	cout<<"1. Select Table & Take Food Order \n";
     	cout<<"2. View Categorized Menu \n";
